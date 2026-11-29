@@ -21,8 +21,10 @@ inert if Bases and Stations is not installed.
 
 ## Installation
 
-Copy the `StationDecommission` folder into `GameData/ContractPacks/` so that you end
-up with `GameData/ContractPacks/StationDecommission/StationDecommission.cfg`.
+Download `ContractConfigurator-StationDecommission_vX.Y.Z.zip` from the
+[releases page](https://github.com/Rjoande/ContractPack-StationDecommission/releases)
+and merge its `GameData` folder with the one in your KSP install, so that you end up
+with `GameData/ContractPacks/StationDecommission/StationDecommission.cfg`.
 
 ## The contract
 
