@@ -11,7 +11,7 @@ contract of Bases and Stations becomes available again for that body.
 
 ## Requirements
 
-- Kerbal Space Program 1.8.1 - 1.12.x
+- Kerbal Space Program 1.12.x
 - [Contract Configurator](https://github.com/jrossignol/ContractConfigurator) 1.30 or later
 - [Contract Pack: Bases and Stations](https://github.com/linuxgurugamer/KerbinSpaceStation) 3.7 or later
 - ModuleManager (already required by the packs above)
@@ -36,7 +36,7 @@ with `GameData/ContractPacks/StationDecommission/StationDecommission.cfg`.
 - Step 1: leave nobody aboard the station.
 - Step 2: deorbit and destroy the station.
 - Rewards: 50,000 funds plus 5,000 per crew seat, and a little reputation.
-  25,000 funds advance, 25,000 funds penalty on failure.
+  25,000 funds advance; on failure you lose 50,000 funds (the advance plus 25,000).
 - Deadline: 500 days after acceptance. At most one active at a time.
 - Like most Bases and Stations contracts, generation is gated by the shared
   `randomRoll` of the group, so it is not offered every time.
