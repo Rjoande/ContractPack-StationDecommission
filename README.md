@@ -1,5 +1,9 @@
 # Contract Pack: Station Decommission
 
+![A space station breaking up during re-entry](docs/images/station-reentry.jpg)
+
+*Visual effects by Firefly and VolumetricExplosions, not included in this pack.*
+
 An add-on for [Contract Pack: Bases and Stations](https://github.com/linuxgurugamer/KerbinSpaceStation)
 (KerbinSpaceStation) for Kerbal Space Program.
 
