@@ -13,6 +13,8 @@ once a station has been in orbit for at least one Kerbin year, you may be asked 
 evacuate it and deorbit it. When the station is gone, the "Launch a station"
 contract of Bases and Stations becomes available again for that body.
 
+Discussion and support: [forum thread](https://forum.kerbalspaceprogram.com/topic/232360-112x-contract-pack-station-decommission-give-your-old-space-stations-a-fiery-retirement/).
+
 ## Requirements
 
 - Kerbal Space Program 1.12.x
