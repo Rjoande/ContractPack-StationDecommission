@@ -10,6 +10,7 @@ x_netkan_github:
   prereleases: false
 license: MIT
 resources:
+  homepage: https://forum.kerbalspaceprogram.com/topic/232360-*
   repository: https://github.com/Rjoande/ContractPack-StationDecommission
 tags:
   - config
