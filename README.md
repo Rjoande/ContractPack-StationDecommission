@@ -18,7 +18,8 @@ Discussion and support: [forum thread](https://forum.kerbalspaceprogram.com/topi
 ## Requirements
 
 - Kerbal Space Program 1.12.x
-- [Contract Configurator](https://github.com/jrossignol/ContractConfigurator) 1.30 or later
+- [Contract Configurator](https://github.com/jrossignol/ContractConfigurator) 1.30 or later (tested with 1.30.5 and with
+  the [KSP-RO 2.14.0.0](https://github.com/KSP-RO/ContractConfigurator) that CKAN installs)
 - [Contract Pack: Bases and Stations](https://github.com/linuxgurugamer/KerbinSpaceStation) 3.7 or later
 - ModuleManager (already required by the packs above)
 
