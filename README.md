@@ -2,8 +2,6 @@
 
 [![Version](https://img.shields.io/github/v/release/Rjoande/ContractPack-StationDecommission?include_prereleases&label=version&labelColor=1b2130&color=f2a541)](https://github.com/Rjoande/ContractPack-StationDecommission/releases)
 
-# Contract Pack: Station Decommission
-
 ![A space station breaking up during re-entry](docs/images/station-reentry.jpg)
 
 *Visual effects by Firefly and VolumetricExplosions, not included in this pack.*
