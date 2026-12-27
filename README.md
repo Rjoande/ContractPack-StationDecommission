@@ -105,5 +105,12 @@ a nickname is fine. Files are deleted once the issue is closed.
 
 ## License
 
-MIT. See [`LICENSE`](LICENSE). Bases and Stations is Copyright (c) severedsolo 2015,
-maintained by linuxgurugamer, MIT licensed.
+The contract pack is released under the MIT license: see [`LICENSE`](LICENSE). The screenshots in
+`docs/images` are licensed under CC BY-SA 4.0 (see [`docs/images/LICENSE.txt`](docs/images/LICENSE.txt));
+only the contract shown in them is covered, not the game graphics.
+
+Bases and Stations is Copyright (c) severedsolo 2015, maintained by linuxgurugamer, MIT licensed.
+
+Kerbal Space Program, the Kerbals and all related characters, names, marks and settings belong to
+their respective owners. They appear here as fan content and are not covered by this license. This
+project is not affiliated with or endorsed by the owners of Kerbal Space Program.
