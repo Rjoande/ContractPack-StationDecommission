@@ -1,5 +1,6 @@
 ![Contract Pack: Station Decommission](https://rjoande.github.io/headers/station-decommission.jpg)
 
+[![CKAN](https://img.shields.io/badge/CKAN-indexed-3fa34d?labelColor=1b2130)](https://github.com/KSP-CKAN/CKAN-meta/tree/master/ContractConfigurator-StationDecommission)
 [![Version](https://img.shields.io/github/v/release/Rjoande/ContractPack-StationDecommission?include_prereleases&label=version&labelColor=1b2130&color=f2a541)](https://github.com/Rjoande/ContractPack-StationDecommission/releases)
 
 ![A space station breaking up during re-entry](docs/images/station-reentry.jpg)
@@ -30,7 +31,10 @@ inert if Bases and Stations is not installed.
 
 ## Installation
 
-Download `ContractConfigurator-StationDecommission_vX.Y.Z.zip` from the
+Available through CKAN (search for "Station Decommission"), which also installs the
+required mods for you.
+
+To install manually, download `ContractConfigurator-StationDecommission_vX.Y.Z.zip` from the
 [releases page](https://github.com/Rjoande/ContractPack-StationDecommission/releases)
 and merge its `GameData` folder with the one in your KSP install, so that you end up
 with `GameData/ContractPacks/StationDecommission/StationDecommission.cfg`.
